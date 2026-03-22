@@ -3,63 +3,94 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Smita Das — Portfolio</title>
+  <title>Smita Das | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
-  <!-- HEADER -->
-  <header class="site-header">
-    <h1>Smita Das</h1>
-    <p class="subtitle">Full Stack Developer | MERN | Cloud Enthusiast</p>
-  </header>
 
-  <!-- PROJECTS SECTION -->
-  <section id="projects" class="container">
-    <h2>Projects</h2>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2>Smita Das</h2>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
 
-    <div class="project">
-      <img src="C:\Users\Surajit Kar\Desktop\portfolio\assests\project1.png" alt="Project 1" />
-      <div>
-        <h3>FlavorShare</h3>
-        <p>Recipe sharing web app built using MERN stack with image upload and authentication.</p>
-        <a href="https://github.com/yourusername/flavorshare" target="_blank">View Source</a>
-      </div>
-    </div>
+<!-- HERO -->
+<section class="hero">
+  <img src="profile1.jpeg" class="profile-img">
+  <h1>Hi, I'm Smita Das</h1>
+  <p>Full Stack Developer | MERN | Cloud Enthusiast</p>
+</section>
 
-    <div class="project">
-      <img src="C:\Users\Surajit Kar\Desktop\portfolio\assests\project2.png" alt="Project 2" />
-      <div>
-        <h3>Used Car Price Prediction</h3>
-        <p>Machine learning model to predict used car prices using Linear Regression.</p>
-        <a href="https://github.com/yourusername/car-price-predictor" target="_blank">View Source</a>
-      </div>
-    </div>
-  </section>
+<!-- ABOUT -->
+<section id="about" class="container">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate developer focused on building clean, responsive and
+    user-friendly applications using modern web technologies.
+  </p>
+</section>
 
-  <!-- SKILLS SECTION -->
-  <section id="skills" class="container">
-    <h2>Skills</h2>
-    <ul>
-      <li>JavaScript, HTML, CSS</li>
-      <li>React, Node.js, Express, MongoDB</li>
-      <li>Docker, AWS, GitHub, Netlify</li>
-    </ul>
-  </section>
+<!-- PROJECTS -->
+<section id="projects" class="container">
+  <h2>Projects</h2>
 
-  <!-- CONTACT SECTION -->
-  <section id="contact" class="container">
-    <h2>Contact</h2>
-    <p>Email: <a href="smitadas302005@gmail.com">smitadas302005@gmail.com</a></p>
-    <p>GitHub: <a href="https://github.com/smitadas" target="_blank">github.com/smitadas</a></p>
-  </section>
+  <div class="project-box">
+    <h3>FlavorShare</h3>
+    <p>MERN recipe sharing platform with authentication and image upload.</p>
+    <a href="https://github.com/Smi-das" target="_blank">View Project</a>
+  </div>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Smita Das</p>
-  </footer>
+  <div class="project-box">
+    <h3>Car Price Predictor</h3>
+    <p>Machine learning model using Linear Regression.</p>
+    <a href="https://github.com/Smi-das" target="_blank">View Project</a>
+  </div>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+</section>
+
+<!-- SKILLS -->
+<section class="container">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>Node.js</span>
+    <span>MongoDB</span>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="container resume">
+  <h2>Resume</h2>
+  <p>Download my resume to know more about my experience and skills.</p>
+  <a href="assets/resume.pdf" class="resume-btn" download>Download Resume</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container">
+  <h2>Contact</h2>
+  <p>Email: smitadas302005@gmail.com</p>
+  <p>GitHub: github.com/Smi-das</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© <span id="year"></span> Smita Das</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
 </body>
 </html>
